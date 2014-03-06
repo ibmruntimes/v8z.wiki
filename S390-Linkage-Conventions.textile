@@ -1,0 +1,19 @@
+The following documents the V8 Javascript linkage conventions for S390.
+
+{background:#ddd}. |_. Register |_. Usage |_. Call Effect |_. Comments |
+|<. r0 |=.  |<. Volatile |<. |
+|<. r1 |=.  |<. Volatile |<. |
+|<. r2 |=.  parm 1 |<. Volatile |<. |
+|<. r3 |=.  parm 2 |<. Volatile |<. |
+|<. r4 |=.  parm 3 |<. Volatile |<. |
+|<. r5 |=.  parm 4 |<. Volatile |<. |
+|<. r6 |=.  parm 5 |<. Saved |<. |
+|<. r7 |=.  |<. Saved |<. |
+|<. r8 |=.  |<. Saved |<. |
+|<. r9 |=.  |<. Saved |<. |
+|<. r10 |=. |<. Saved |<. Roots Register |
+|<. r11 |=. fp |<. Saved |<. Frame Pointer |
+|<. r12 |=. ip |<. TBD |<. Intraprocedural pointer |
+|<. r13 |=. cp |<. TBD |<. Context Pointer |
+|<. r14 |=. ra |<. Volatile |<. Return Address / Link Register |
+|<. r15 |=. sp |<. Saved |<. Stack Pointer |
