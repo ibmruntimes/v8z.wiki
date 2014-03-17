@@ -3,7 +3,7 @@ The following documents the V8 Javascript linkage conventions for S390.
 {background:#ddd}. |_. Register |_. Usage |_. Call Effect |_. Comments |
 |<. r0 |=.  |<. Volatile |<. |
 |<. r1 |=.  |<. Volatile |<. |
-|<. r2 |=.  parm 1 |<. Volatile |<. |
+|<. r2 |=.  parm 1 / return value |<. Volatile |<. |
 |<. r3 |=.  parm 2 |<. Volatile |<. |
 |<. r4 |=.  parm 3 |<. Volatile |<. |
 |<. r5 |=.  parm 4 |<. Volatile |<. |
