@@ -13,7 +13,7 @@ The following documents the V8 Javascript linkage conventions for S390.
 |<. r9 |=.  |<. Saved |<. |
 |<. r10 |=. |<. Saved |<. Roots Register |
 |<. r11 |=. fp |<. Saved |<. Frame Pointer |
-|<. r12 |=. ip |<. TBD |<. Intraprocedural pointer |
-|<. r13 |=. cp |<. TBD |<. Context Pointer |
+|<. r12 |=. ip |<. Volatile |<. Intraprocedural pointer |
+|<. r13 |=. cp |<. Saved |<. Context Pointer |
 |<. r14 |=. ra |<. Volatile |<. Return Address / Link Register |
 |<. r15 |=. sp |<. Saved |<. Stack Pointer |
