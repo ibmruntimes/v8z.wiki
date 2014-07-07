@@ -6,7 +6,7 @@ To do so, start by cloning the V8z code from GitHub:
 
 The header files which may be required by other products invoking the libv8.so APIs are included in _v8z/include_.
 
-To build the 31-bit libv8.so library:
+To build the **31-bit** libv8.so library:
 
 	cd v8z
 	make dependencies
@@ -14,7 +14,7 @@ To build the 31-bit libv8.so library:
 
 The 31-bit library will be found in _v8z/out/s390.release/lib.target/libv8.so_.
 
-To build 64-bit libv8.so:
+To build **64-bit** libv8.so library:
 	
 	cd v8z
 	make dependencies
