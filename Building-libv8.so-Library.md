@@ -6,7 +6,7 @@ To do so, start by cloning the V8z code from GitHub:
 
 ### Header files
 
-V8 header files which may be required by other products invoking the libv8.so APIs.  These header files are found in _v8z/include_.
+V8 header files may be required to build products invoking the libv8.so APIs.  These header files are found in _v8z/include_.
 
 ### Building 31-bit libv8.so
 
