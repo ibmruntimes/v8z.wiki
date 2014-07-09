@@ -5,3 +5,7 @@ To build MongoDB on Linux on System Z:
 2.  Clone the latest MongoDB fork from PPC, which includes changes for big-endian platforms.  As of July 9, 2014, we recommend you get the branch r2.4.9-ppc, as the 2.6.1 branch has not been made big-endian aware.
 
 	git clone https://github.com/ibmsoe/mongo
+	git fetch
+	git checkout -b r2.4.9-ppc remotes/origin/r2.4.9-ppc
+
+
