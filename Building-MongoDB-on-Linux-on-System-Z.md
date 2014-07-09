@@ -8,4 +8,6 @@ To build MongoDB on Linux on System Z:
 		git fetch
 		git checkout -b r2.4.9-ppc remotes/origin/r2.4.9-ppc
 
+3. To build MongoDB
+
 
