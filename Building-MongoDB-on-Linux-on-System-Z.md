@@ -10,7 +10,7 @@ To build MongoDB on Linux on System Z:
 
 3. Building MongoDB requires SCons, which can be downloaded and installed from [SCons 2.3.1 Downloads](http://sourceforge.net/projects/scons/files/scons/2.3.1)
 
-4. Copy the matching header files from your v8z/include directory into mongo/src.
+4. Copy the matching header files from your v8z/include directory into mongo/src.  In order to use libv8.so, mongo requires the corresponding v8 headers for the API interfaces.
 
 5.  In the mongo directory, execute the following to build:
 
