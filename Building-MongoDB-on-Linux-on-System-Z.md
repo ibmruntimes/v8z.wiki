@@ -12,12 +12,14 @@ To build MongoDB on Linux on System Z:
 
 4. Copy the matching header files from your v8z/include directory into mongo/src.
 
-5.  In the mongo directory, execute:
+5.  In the mongo directory, execute the following to build:
 
   31-bit:
+
 		scons --31 --usev8 --use-system-v8 all
 
   64-bit:
+
 		scons --64 --usev8 --use-system-v8 all
 
   You can replace 'all' with specific binaries you are interested in building (i.e. mongod).
