@@ -1,8 +1,9 @@
 The V8 runtime can be built as a standalone shared library, to be invoked by other products.
 
-To do so, start by cloning the V8z code from GitHub:
+To do so, start by cloning the V8z code from GitHub, and using the current stable release 3.14:
 
 	git clone https://github.com/andrewlow/v8z.git
+	git checkout 3.14-s390 -b 3.14-s390
 
 ### Header files
 
