@@ -14,7 +14,6 @@ V8 header files may be required to build products invoking the libv8.so APIs.  T
 
 Execute the following commands:
 
-	cd v8z
 	make dependencies
 	make s390 -j4 library=shared
 
@@ -24,7 +23,6 @@ The 31-bit library will be found in _v8z/out/s390.release/lib.target/libv8.so_.
 
 Execute the following commands:
 	
-	cd v8z
 	make dependencies
 	make s390x -j4  library=shared
 
