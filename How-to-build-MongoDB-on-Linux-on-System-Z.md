@@ -1,1 +1,1 @@
-The [Linux on IBM z Systems Open-Source Team](https://github.com/linux-on-ibm-z) has created updated instructions for building MongoDB 2.4.9 and 2.6.6.  Please refer to: https://github.com/linux-on-ibm-z/docs/wiki/Building-MongoDB
+The [Linux on IBM z Systems Open-Source Team](https://github.com/linux-on-ibm-z) has created updated instructions for building MongoDB 2.4, 2.6 and 3.0.  Please refer to: https://github.com/linux-on-ibm-z/docs/wiki/Building-MongoDB
